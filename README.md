@@ -63,6 +63,19 @@ repository states no licence. No X/Twitter API is used.
 | 10 | Templated jokes | 54 | "... is a worthy replacement for your ... sock" |
 | 4 | Templated bot replies | 16 | "Blah blah, I don't care about your ... miss ..., go to stripclub" |
 
+![Cluster sizes](docs/figures/cluster_sizes.png)
+
+![UMAP map of the clusters](docs/figures/cluster_map.png)
+
+![Groups mentioned per cluster](docs/figures/target_groups.png)
+
+<details>
+<summary>Choosing k</summary>
+
+![Silhouette by k](docs/figures/k_selection.png)
+
+</details>
+
 What comes out:
 
 - **Most "abusive" tweets are not hate speech.** The data was collected by searching for
