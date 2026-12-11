@@ -1,0 +1,19 @@
+{
+  "_comment": "Human labels for the clusters of the reference run (k=12, seed=0). Written after reading the top terms and sample tweets of each cluster; re-check them if you change k, seed or library versions.",
+  "k": 12,
+  "seed": 0,
+  "clusters": {
+    "0": {"name": "Everyday anecdotes", "theme": "Everyday life"},
+    "1": {"name": "NSFW promotion", "theme": "Sexual spam & NSFW"},
+    "2": {"name": "Porn-bot handles", "theme": "Bots & templates"},
+    "3": {"name": "Gender, sexual violence, abortion", "theme": "Politics & society"},
+    "4": {"name": "Templated bot replies", "theme": "Bots & templates"},
+    "5": {"name": "Opinions & rants", "theme": "Insults & rants"},
+    "6": {"name": "Slurs & direct insults", "theme": "Insults & rants"},
+    "7": {"name": "Twitter meta & cam spam", "theme": "Sexual spam & NSFW"},
+    "8": {"name": "TV, games & sport", "theme": "Entertainment"},
+    "9": {"name": "Sexual & bodily talk", "theme": "Sexual & bodily talk"},
+    "10": {"name": "Templated jokes", "theme": "Bots & templates"},
+    "11": {"name": "Multilingual slang", "theme": "Other"}
+  }
+}
